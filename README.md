@@ -33,3 +33,5 @@ Sau khi làm mình nhận ra 1 vài điểm yếu của mạch đóng ngắt ng�
 Nếu có gì sai thì mấy bạn hãy góp ý giúp mình nhé 
 
 **Nói thật lòng, hồi đó cái mình nghĩ để làm chỉ như 1 món đồ chơi nhưng mà mình chỉ muốn làm 1 cái gì đó to lớn và xịn hơn để tạo ra giá trị giúp ích cho xã hội thôi.** 
+
+*`Copilot` chỉ hỗ trợ mình sửa định dạng html và css trong file Readme.md 
