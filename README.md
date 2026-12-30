@@ -1,10 +1,17 @@
 # Automatic-hand-washing-machine
-**Description:** Máy rửa tay tự động bao gồm mạch tự động đóng ngắt của Hshop, máy bơm và khung sản phẩm mình tự làm và mình tự kết nối. Dự án bị lãng quên từ 2020.
+**Description:** Đây là 1 dự án mình đã bỏ quên từ 2020. Máy rửa tay tự động ngày xưa mình muốn làm cho trường nhưng mà không có thời gian do việc học khá nặng và mình lại thiếu kiến khá nhiều kiến thức để tạo sản phẩm và cộng thêm việc mạch đóng ngắt tự động của Hshop lúc đó lại có nhiều vấn đề.
 
+<h2>Danh sách nhận</h2>  
 <p align="center">
-  <img src="demo.gif" alt="Automatic hand washing machine demo" width="640">
+<img width="838" height="792" alt="image" src="https://github.com/user-attachments/assets/af9312e5-f1f4-4980-b6a0-fd4e25cbaf96" />
 </p>
 
+<h2>Video Demo</h2> 
+<p align="center">
+  <img src="demo.gif" alt="Automatic hand washing machine demo" width="360" height="640">
+</p>
+
+<h2>Inside the enclosure (Circuit board and the connection of components)</h2> 
 <p align="center">
 <img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/72941d1e-2126-4a53-951e-da16d966c477" />
 </p>
@@ -20,3 +27,5 @@ Sau khi làm mình nhận ra 1 vài điểm yếu của mạch đóng ngắt ng�
 - Độ bền & cách ly hạn chế: Đế IC dễ lỏng khi rung/ẩm, PCB 1 lớp có khoảng cách cách ly 220VAC kém an toàn với tải cảm lớn.
 
 Nếu có gì sai thì mấy bạn hãy góp ý giúp mình nhé 
+
+**Nói thật lòng, hồi đó cái mình nghĩ để làm chỉ như 1 món đồ chơi nhưng mà mình chỉ muốn làm 1 cái gì đó to lớn và xịn hơn để tạo ra giá trị giúp ích cho xã hội thôi.** 
