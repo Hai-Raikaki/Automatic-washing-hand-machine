@@ -5,7 +5,7 @@
 (https://github.com/Hai-Raikaki/Automatic-washing-hand-machine/blob/main/Video%20Project%206%20(1).mp4)
 
 <p align="center">
-<img width="1005" height="686" alt="image" src="https://github.com/user-attachments/assets/63d23c82-4440-47d3-bcca-402b83d7d9f2" />
+<img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/72941d1e-2126-4a53-951e-da16d966c477" />
 </p>
 
 Sau khi làm mình nhận ra 1 vài điểm yếu của mạch đóng ngắt ngày xưa mình đã nhận từ Hshop:
