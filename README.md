@@ -8,9 +8,7 @@ https://www.facebook.com/hshopvn/posts/pfbid02FgkZFQREDAC4ZTs8coX2V2fP5HTUAi8Va4
 
 <h2>Video Demo</h2> 
 <p align="center">
-  <a href="https://github.com/Hai-Raikaki/Automatic-washing-hand-machine/blob/main/Hand%20washing%20machine%20proj.mp4">
-    <img src="demo.gif" alt="Automatic hand washing machine demo - click to open and play video" width="360" height="640">
-  </a>
+  <a href="https://github.com/Hai-Raikaki/Automatic-washing-hand-machine/blob/main/Hand%20washing%20machine%20proj.mp4">▶ Xem video demo</a>
 </p>
 
 <h2>Inside the enclosure (Circuit board and the connection of components)</h2> 
