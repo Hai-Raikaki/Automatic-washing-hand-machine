@@ -1,5 +1,5 @@
 # Automatic-hand-washing-machine
-**Description:** Đây là 1 dự án mình đã bỏ quên từ 2020. Máy rửa tay tự động ngày xưa mình muốn làm cho trường nhưng mà không có thời gian do việc học khá nặng và mình lại thiếu khá nhiều kiến thức để tạo sản phẩm và cộng thêm việc mạch đóng ngắt tự động của Hshop lúc đó lại có nhiều vấn đề.
+**Description:** Đây là 1 dự án mình đã bỏ quên từ 2020. Máy rửa tay tự động ngày xưa mình muốn làm cho trường nhưng mà không có thời gian do việc học khá nặng và mình lại thiếu khá nhiều kiến thức để tạo sản phẩm và cộng thêm việc mạch đóng ngắt tự động của Hshop lúc đó lại có nhiều vấn đề. Vả lại hồi đó mình lại còn muốn làm nhiều hơn cả trong cái repo này.
 
 <h2>Danh sách nhận</h2>
 
