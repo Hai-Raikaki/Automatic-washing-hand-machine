@@ -2,9 +2,7 @@
 **Description:** Đây là 1 dự án mình đã bỏ quên từ 2020. Máy rửa tay tự động ngày xưa mình muốn làm cho trường nhưng mà không có thời gian do việc học khá nặng và mình lại thiếu khá nhiều kiến thức để tạo sản phẩm và cộng thêm việc mạch đóng ngắt tự động của Hshop lúc đó lại có nhiều vấn đề.
 
 <h2>Danh sách nhận</h2>  
-<p align="center">
-<img width="838" height="792" alt="image" src="https://github.com/user-attachments/assets/af9312e5-f1f4-4980-b6a0-fd4e25cbaf96" />
-</p>
+<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fhshopvn%2Fposts%2Fpfbid02FgkZFQREDAC4ZTs8coX2V2fP5HTUAi8Va4YJG8YccCnUU8XftffN6mZdJVpAfMchl&show_text=true&width=500" width="500" height="734" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
 
 <h2>Video Demo</h2> 
 <p align="center">
