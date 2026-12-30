@@ -1,7 +1,7 @@
 # Automatic-hand-washing-machine
 **Description:** Máy rửa tay tự động bao gồm mạch tự động đóng ngắt của Hshop, máy bơm và khung sản phẩm mình tự làm và mình tự kết nối. Dự án bị lãng quên từ 2020.
 
-> 🎥 **Video demo:** [Video Project 6 (1).mp4](https://github.com/Hai-Raikaki/Automatic-washing-hand-machine/blob/main/Video%20Project%206%20(1).mp4)
+[> 🎥 **Video demo:** [Video Project 6 (1).mp4](https://github.com/Hai-Raikaki/Automatic-washing-hand-machine/blob/main/Video%20Project%206%20(1).mp4)](https://github.com/Hai-Raikaki/Automatic-washing-hand-machine/blob/main/Video%20Project%206%20(1).mp4)
 
 <p align="center">
 <img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/72941d1e-2126-4a53-951e-da16d966c477" />
