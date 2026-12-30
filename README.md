@@ -3,7 +3,7 @@
 
 **Mạch đóng ngắt tự động là của Hshop.**
 
-**Còn lại từ kết nối mạch, nguồn, máy bơm, ống nước và làm khung cho sản phẩm là mình tự làm hết. **
+**Còn lại từ kết nối mạch, nguồn, máy bơm, ống nước và làm khung cho sản phẩm là mình tự làm hết.**
 
 <h2>Danh sách nhận</h2>
 
