@@ -12,7 +12,9 @@ https://www.facebook.com/hshopvn/posts/pfbid02FgkZFQREDAC4ZTs8coX2V2fP5HTUAi8Va4
 
 <h2>Video Demo</h2> 
 <p align="center">
-  <img src="demo.gif" alt="Automatic hand washing machine demo" width="360" height="640">
+  <video src="./Hand%20washing%20machine%20proj.mp4" width="360" height="640" controls playsinline>
+    Trình duyệt của bạn không hỗ trợ phát video MP4.
+  </video>
 </p>
 
 <h2>Inside the enclosure (Circuit board and the connection of components)</h2> 
